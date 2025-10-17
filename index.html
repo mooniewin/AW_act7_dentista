@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinica Dental</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style/style.css">
+    <!-- para los icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- nuevo componente: toast -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="cookieToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">holii, usamos cookies :D</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Esta página utiliza cookies para mejorar tu experiencia.
+            </div>
+        </div>
+    </div>
+
+    <!-- menu -->
+    <nav class="navbar navbar-expand-lg" style="background-color: #ffffff;" data-bs-theme="primary">
+        <div class="container">
+            <!-- no mover, diseño responsivo -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03"
+                aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- para el icono -->
+            <img src="images/logo.jpg" alt="Logotipo Clinica Dental" class="logo">
+            <!-- margen: m , izquierda: e, derecha: s, espaciado: 0-->
+            <a class="navbar-brand ms-3" href="#"> <strong> Dental </strong> </a>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+
+                <!-- menu -->
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Sobre nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Servicios</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Garantía</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Nuevo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Nuestros pacientes</a>
+                    </li>
+                    <!-- boton redondeado con pill y px 4 para que no quede aplastado -->
+                    <li class="nav-item ms-auto">
+                        <a class="btn btn-primary rounded-pill px-4" href="#">Agendar cita</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- neuvo componente: progress  -->
+    <div class="progress fixed-top" role="progressbar" style="height: 25px; z-index: 1100;"
+        aria-label="Progreso en la página" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+        <div id="progressBar" class="progress-bar" style="width: 0%;">0%</div>
+    </div>
+
+    <!-- header, imagen de fondo -->
+    <header id="inicio" class="py-5">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-sm-6">
+                    <div class="inicio-titulo">
+
+                        <h1 class="mb-1 text-start">Manten tu sonrisa <span>saludable</span> </h1>
+                        <h5 class="mt-2">Cuidamos tu sonrisa con tecnología de vanguardia y un equipo que te hace sentir
+                            como en casa.</h5>
+
+                        <!-- le pone el flex, acostado y parado, espacio entre el h3 y el boton, margen superior, quita el margen de abajo -->
+                        <div class="d-flex justify-content-start align-items-start gap-3 mt-4 mb-0">
+                            <a href="#" class="btn btn-primary rounded-pill px-4">Agenda tu cita aquí</a>
+                            <h3 class="mb-0">O llámanos al 477 859 62 10</h3>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- lo que ofrecen, servicios / productos  -->
+    <section class="loQueHacen py-5"> <!-- pading máximo en y -->
+        <div class="container">
+            <h2 class="text-center"> Proveemos salud dental a las familias de nuestra comunidad </h2>
+            <div class="row mt-2">
+
+                <div class="col-md text-center h-100 border rounded p-4 mx-2">
+                    <img src="images/icon_servicio1.png" alt="Odontología avanzada" class="rounded-circle mb-3"
+                        width="80" height="80">
+                    <h4> Odontología avanzada </h4>
+                </div>
+
+                <div class="col-md text-center h-100 border rounded p-4 mx-2">
+                    <img src="images/icon_servicio2.png" alt="Equipos Innovadores" class="rounded-circle mb-3"
+                        width="80" height="80">
+                    <h4> Equipos Innovadores </h4>
+                </div>
+
+                <div class="col-md text-center h-100 border rounded p-4 mx-2">
+                    <img src="images/icon_servicio3.png" alt="Consultorios cómodos" class="rounded-circle mb-3"
+                        width="80" height="80">
+                    <h4> Consultorios cómodos </h4>
+                </div>
+
+                <div class="col-md text-center h-100 border rounded p-4 mx-2">
+                    <img src="images/icon_servicio4.png" alt="Médicos confiables" class="rounded-circle mb-3" width="80"
+                        height="80">
+                    <h4> Médicos confiables </h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- galeria con el equipo que usan -->
+    <section class="galeria py-5 bg-light"> <!-- padding en y, fondo gris claro -->
+        <div class="container">
+            <h2 class="text-center mb-3"> Nuestro equipo </h2> <!-- margen abajo: mb -->
+            <!-- carrusel de bootstrap: *MODIFICAR EL img src* -->
+            <div id="carouselExampleIndicators" class="carousel slide">
+                <!-- para que se vean las rayitas, cambiar numeros en: SLIDE, DATA-BS-SLIDE-TO -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                        aria-label="Slide 4"></button>
+                </div>
+                <!-- IMAGENES -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="images/equipo1.jpg" class="d-block w-100" alt="Primer equipo de dentista">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/equipo2.jpg" class="d-block w-100" alt="Segundo equipo de dentista">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/equipo3.jpg" class="d-block w-100" alt="Tercer equipo de dentista">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="images/equipo4.jpg" class="d-block w-100" alt="Cuarto equipo de dentista">
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- catálogo de productos y servicios (12) -->
+    <section class="servicios">
+        <div class="container">
+            <h2 class="text-center mb-3"> Servicios que realizamos </h2>
+
+            <div class="row">
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio1_odontopetria.png" class="card-img-top" alt="Odontopediatría">
+                        <div class="card-body">
+                            <h5 class="card-title"> Odontopediatría </h5>
+                            <p class="card-text">El cuidado de la dentadura infantil es de vital importancia para
+                                conseguir una dentadura fuerte y sana.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio2_periodoncia.png" class="card-img-top" alt="Periodoncia">
+                        <div class="card-body">
+                            <h5 class="card-title"> Periodoncia </h5>
+                            <p class="card-text">La Periodoncia trata la salud de las encías que son tan importantes
+                                como las piezas dentales.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio3_disenioSonrisa.png" class="card-img-top" alt="Diseño de sonrisa">
+                        <div class="card-body">
+                            <h5 class="card-title"> Diseño de sonrisa </h5>
+                            <p class="card-text">Consiste en llevar los dientes a unas condiciones ideales de tamaño,
+                                forma y color, buscando llevar a los dientes hasta un estado natural, armónico y
+                                visualmente agradable.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">>
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio4_implantologia.png" class="card-img-top" alt="Implantología">
+                        <div class="card-body">
+                            <h5 class="card-title"> Implantología </h5>
+                            <p class="card-text">El implante dental está recomendado para casos de pérdidas de dientes
+                                por enfermedad, tras la pérdida dental debidqa a accidentes y en caso de ausencia
+                                congénita de dientes.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio5_protesisBucales.png" class="card-img-top" alt="Protésis Bucales">
+                        <div class="card-body">
+                            <h5 class="card-title"> Protésis Bucales </h5>
+                            <p class="card-text">Permiten sustituir a los dientes y otras estructuras orales, con el
+                                restablecimiento de las funciones estéticas, fonéticas y masticatorias.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio6_carillasDentales.png" class="card-img-top" alt="Carillas Dentales">
+                        <div class="card-body">
+                            <h5 class="card-title"> Carillas Dentales </h5>
+                            <p class="card-text"> Las carillas son unas capas delgadas de porcelana hechas a la medida
+                                que cubre la parte del enfrente de los dientes y se utilizan para cerrar espacios,
+                                dientes manchados, con mala formación o ligeramente chuecos.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio7_resinasAltaEstetica.png" class="card-img-top"
+                            alt="Resinas de Alta Estética">
+                        <div class="card-body">
+                            <h5 class="card-title"> Resinas de Alta Estética </h5>
+                            <p class="card-text">Las resinas son del color del diente y se colocan en la superficie de
+                                los mismos igualando su apariencia natural, después d eeliminar caries, fractura a
+                                restaurar, espacioes entre los dientes, etc.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio8_endodoncia.png" class="card-img-top" alt="Endodoncia">
+                        <div class="card-body">
+                            <h5 class="card-title"> Endodoncia </h5>
+                            <p class="card-text">La Endodoncia sirve para conservar las piezas dentales sin la necesidad
+                                de recurrir a la extracción del diente, y es el último recurso para conservar aquellos
+                                dientes que tienen alguna afección en el nervio dental y su periferia.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio9_cirugiaMaxilofacial.png" class="card-img-top"
+                            alt="Cirugía Maxilofacial">
+                        <div class="card-body">
+                            <h5 class="card-title"> Cirugía Maxilofacial </h5>
+                            <p class="card-text">Los terceros molares, comúnmente llamados "muelas del juicio", pueden
+                                permanecer en boca siempre y cuando se encuentren correctamente posicionadas, pero
+                                desgraciadamente, esto no sucede en la mayoría de los casos.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row ">
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio10_colocacionBrackets.png" class="card-img-top"
+                            alt="Colocación de Brackets">
+                        <div class="card-body">
+                            <h5 class="card-title"> Colocación de Brackets </h5>
+                            <p class="card-text">Los brackets son piezas que se adhieren a los dientes en un tratamiento
+                                de ortodoncia para corregir su alineación y la mordida.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio11_radiografíaDental.png" class="card-img-top"
+                            alt="Radiografía dental">
+                        <div class="card-body">
+                            <h5 class="card-title"> Radiografía dental </h5>
+                            <p class="card-text">Diagnóstico rápido y seguro con mínima radiación.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md text-center h-100 p-2 mx-3 d-flex align-items-stretch">
+                    <div class="card" style="width: 18rem;">
+                        <img src="images/servicio12_selladorDental.png" class="card-img-top" alt="Sellador Dental">
+                        <div class="card-body">
+                            <h5 class="card-title"> Sellador Dental </h5>
+                            <p class="card-text">Es una capa protectora de resina o plático que nuestros dentistas
+                                aplican a las superficies de masticación de los dientes posteriores para prevenir las
+                                caries al llenar las grietas y surcos de los dientes.</p>
+                            <a href="#" class="btn btn-sm btn-primary rounded-pill"> Leer más </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- los dentistas  -->
+    <section class="dentistas py-5 bg-light"> <!-- pading máximo en y -->
+        <div class="container">
+            <h2 class="text-center"> Nuestros médicos </h2>
+            <div class="row">
+
+                <div class="col-md text-center h-100 p-4 mx-3">
+                    <img src="images/dentista1.jpg" alt="Dra. Ana" class="doctores-img mb-3">
+                    <h4> Dra. Ana </h4>
+                    <p class="small text-muted">Especialista en ortodoncia y estética dental.</p>
+                </div>
+
+                <div class="col-md text-center h-100 p-4 mx-3">
+                    <img src="images/dentista2.jpg" alt="Dra. Laura" class="doctores-img mb-3">
+                    <h4> Dra. Laura </h4>
+                    <p class="small text-muted">Pediatra dental: cuidamos las sonrisas de los más pequeños.</p>
+                </div>
+
+                <div class="col-md text-center h-100 p-4 mx-3">
+                    <img src="images/dentista3.jpg" alt="Dr. Carlos" class="doctores-img mb-3">
+                    <h4> Dr. Carlos </h4>
+                    <p class="small text-muted">Cirujano maxilofacial con más de 10 años de experiencia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- footer con redes sociales -->
+    <footer>
+        <p> &copy; 2025 Dental | Contacto: clinicaDental@gmail.com </p>
+        <nav>
+            <a href="https://www.facebook.com" target="_blank">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://www.instagram.com" target="_blank">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.whatsapp.com" target="_blank">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.tiktok.com">
+                <i class="bi bi-tiktok"></i>
+            </a>
+        </nav>
+    </footer>
+
+    <!-- script de javascript al final -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+        </script>
+
+    <!-- para que jale el toast -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toast = new bootstrap.Toast(document.getElementById('cookieToast'));
+            toast.show();
+        });
+    </script>
+
+    <!-- para jale el progress  -->
+    <script>
+        window.addEventListener('scroll', () => {
+            const scrollTop = window.scrollY;
+            const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const scrollPercent = Math.round((scrollTop / docHeight) * 100);
+            const bar = document.getElementById('progressBar');
+            bar.style.width = scrollPercent + '%';
+            bar.textContent = scrollPercent + '%';
+        });
+    </script>
+
+</body>
+
+</html>

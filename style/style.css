@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+nav img {
+    max-height: 50px;
+}
+
+/* un azul para enlaces del menu al pasar el mouse */
+.navbar-nav .nav-link:hover,
+.navbar-nav .btn:hover {
+    color: #0a58ca !important;
+    /* el important, para que se ponga lo que yo digo y no lo que tiene bootstrap */
+    /* usa bootstrap para el text primary enfasis */
+}
+
+/* botn al pasar el mouse */
+.navbar-nav .btn-primary:hover {
+    background-color: white !important;
+    color: #0a58ca !important;
+    border-color: #0a58ca !important;
+}
+
+#inicio {
+    height: 100vh;
+    background-image: url(../images/header2.jpg);
+    background-size: cover;
+}
+
+.inicio-titulo {
+    margin-top: 25vh;
+    color: white !important;
+}
+
+.inicio-titulo h1 {
+    font-size: 4.5rem;
+    /*para que se haga grandote el texto*/
+}
+
+.inicio-titulo .btn-primary:hover {
+    background-color: white !important;
+    color: #0a58ca !important;
+    border-color: #0a58ca !important;
+}
+
+/* para que las cajas midan los mismos */
+.loQueHacen .container .col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.doctores-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    /* recorta sin deformar */
+    border-radius: 50%;
+    /* circulo */
+}
+
+footer {
+    background-color: rgb(91, 86, 86);
+    color:  white !important;
+    padding: 40px;
+    text-align: center;
+}
+
+.bi {
+    color: white !important;
+    font-size: 1.5em;
+    margin: 0 15px;
+}
+
+.bi:hover {
+    color: #0a58ca !important;
+}
+
+/* para q e no me tape el menu */
+#progressBar {
+  position: fixed;
+  top: 56px;        /* altura que dice bootstrap */
+  left: 0;
+  right: 0;
+  height: 5px;
+  z-index: 1020;    /* debajo del navbar */
+}
+
+/* responsivo */
+@media (max-width: 768px) {
+  .loQueHacen img,
+  .servicios img,
+  .dentistas img {
+    display: none; /* q se quiten las imageens  */
+  }
+  
+/* para ponerle a todas las clases alv */
+  .loQueHacen .col,
+  .servicios .col,
+  .dentistas .col {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center; 
+  }
+}
